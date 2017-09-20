@@ -1,1 +1,3 @@
-Welcome to the ComputerScience wiki!
+# CS311 Main Page
+Authors: Jim Samson
+
